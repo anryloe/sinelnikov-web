@@ -33,12 +33,20 @@ dd {
 
 .page-title {
     text-align: center;
+    font-family: sans-serif;
+    margin-top: 30px;
+    color: #333;
+    font-size: 2rem;
 }
 
 .calculator {
-    max-width: 600px;
+    max-width: 400px;
     height: 500px;
-    margin: 0 auto;
+    margin: 50px auto;
+    background-color: #343a40;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.3);
     display: flex;
     flex-direction: column;
     justify-content: space-evenly;
@@ -51,10 +59,15 @@ dd {
 }
 
 .calculator__input {
-    font-size: 3.2rem;
+    font-size: 3rem;
     text-align: right;
     width: 100%;
     height: 100%;
+    border-radius: 10px;
+    border: none;
+    padding-right: 15px;
+    background-color: #495057;
+    color: white;
 }
 
 .calculator__body {
@@ -69,18 +82,23 @@ dd {
 
 .calculator__button {
     cursor: pointer;
-    background-color: #212529;
-    width: 21%;
-    height: 15%;
+    background-color: #495057;
+    width: 20%;
+    height: 18%;
     display: flex;
     justify-content: center;
     align-items: center;
     text-align: center;
-    line-height: 1.2;
+    border-radius: 50%;
+    transition: all 0.2s ease;
 }
 
 .calculator__button:hover {
-    background-color: white;
+    background-color: #ffc107;
+}
+
+.calculator__button:active {
+    transform: scale(0.9);
 }
 
 .calculator__button:hover span.calculator__character {
